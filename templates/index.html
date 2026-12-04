@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>命运转盘 · Wheel of Fate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- 顶部广告位 -->
+    <div class="ad-slot top-ad">
+        <span class="ad-placeholder-text">顶部广告位 728&times;90</span>
+    </div>
+
+    <!-- 主体区域 -->
+    <main class="main-container">
+
+        <!-- 左侧控制面板 -->
+        <section class="control-panel">
+            <h1 class="page-title">🎡 命运转盘</h1>
+            <p class="subtitle">输入选项，让命运来决定吧！</p>
+
+            <label for="optionsInput" class="input-label">抽奖选项（每行一个）</label>
+            <textarea id="optionsInput" class="options-textarea" rows="6" placeholder="每行输入一个选项">吃火锅
+吃烤肉
+吃日料
+减肥不吃</textarea>
+
+            <div class="button-group">
+                <button id="updateBtn" class="btn btn-update">更新选项</button>
+                <button id="spinBtn" class="btn btn-spin">开始抽奖</button>
+            </div>
+
+            <div id="resultDisplay" class="result-display">
+                <span class="result-label">🎉 抽中：</span>
+                <span id="resultText" class="result-text">—</span>
+            </div>
+        </section>
+
+        <!-- 右侧转盘区域 -->
+        <section class="wheel-section">
+            <div class="wheel-container">
+                <div class="pointer"></div>
+                <canvas id="wheelCanvas" width="400" height="400"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 底部广告位 -->
+    <div class="ad-slot bottom-ad">
+        <span class="ad-placeholder-text">底部广告位 728&times;90</span>
+    </div>
+
+    <!-- 底部链接 -->
+    <footer class="footer">
+        <a href="/about" class="footer-link">关于我们</a>
+        <span class="footer-divider">|</span>
+        <a href="/privacy" class="footer-link">隐私政策</a>
+        <p class="footer-copy">&copy; 2024 Wheel of Fate · 命运转盘</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
